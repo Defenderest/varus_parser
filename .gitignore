@@ -1,0 +1,8 @@
+.venv/
+.env
+.idea/
+__pycache__/
+*.py[cod]
+*.egg-info/
+result.csv
+result_test*.csv
